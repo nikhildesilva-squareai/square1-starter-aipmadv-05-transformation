@@ -1,0 +1,21 @@
+department,headcount,ai_literacy_score,data_maturity_score,change_readiness_score,current_ai_tools,budget_allocation,key_champion
+Finance,342,2.4,7.3,3.7,Tableau AI,339966.25,Sarah Chen
+Marketing,294,2.2,4.6,2.2,DataRobot,255150.87,James Okafor
+Sales,28,5.8,7.1,6.9,DataRobot; Midjourney; Google Vertex AI,142704.4,Maria Garcia
+Human Resources,18,7.3,2.4,5.0,Salesforce Einstein; Tableau AI,478820.47,David Kim
+Operations,187,2.3,4.2,4.5,AWS SageMaker; Notion AI,26507.97,Priya Patel
+Customer Service,250,5.6,9.3,4.6,Azure OpenAI; Google Vertex AI,100182.85,Alex Novak
+IT,50,1.9,2.9,4.0,None,428382.27,Fatima Al-Rashid
+Legal,66,4.4,4.9,7.8,Azure OpenAI,180859.0,Tom Wheeler
+Supply Chain,151,6.9,6.8,2.5,DataRobot,85884.23,Lin Zhang
+Product,209,3.6,8.9,6.8,Custom ML Pipeline,422211.7,Aisha Mohammed
+Research & Development,43,3.3,1.3,4.2,Copilot; Tableau AI,457002.38,Carlos Rivera
+Risk & Compliance,305,8.2,3.7,6.6,Jasper; Copilot; Salesforce Einstein,74117.01,Emma Johansson
+Data Engineering,302,5.7,7.3,5.0,Azure OpenAI; Tableau AI; Copilot,257215.52,Raj Krishnamurthy
+Corporate Strategy,61,7.3,8.3,3.1,Grammarly,300222.47,Sophie Dupont
+Procurement,212,4.4,9.5,5.7,None,341740.29,Kenji Tanaka
+Quality Assurance,73,6.7,5.6,3.9,Tableau AI; Salesforce Einstein,220208.8,Olga Petrov
+Facilities,247,1.5,7.1,7.0,Tableau AI,435906.69,Michael Adekunle
+Internal Audit,167,8.0,5.3,3.4,Power Automate; AWS SageMaker,476982.38,Hannah Park
+Investor Relations,286,8.6,6.1,5.4,None,464903.82,Diego Mendez
+Partnerships,172,3.3,3.0,6.0,None,47398.46,Isabelle Moreau
